@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-04",
+  "market_env": {
+    "level": "bear",
+    "score": 22,
+    "signal": "不宜选股"
+  },
+  "picks": [
+    {
+      "symbol": "sh600381",
+      "name": "青海春天",
+      "price": 5.31,
+      "changepercent": 4.118,
+      "trend_score": 94,
+      "tech_score": 64,
+      "total_score": 75.63691213077013,
+      "next_day_prob": 0.4771,
+      "signals": [
+        "均线多头排列(趋势向上)",
+        "MA20上行(中期趋势向好)",
+        "放量站上MA20",
+        "放量长阳(涨4.1%量比2.4)",
+        "突破布林上轨(强势)",
+        "量价健康(涨放量跌缩量)",
+        "RSI=75(偏强)",
+        "KDJ超买(谨慎)",
+        "MACD零轴上方(趋势加速)",
+        "大盘弱势(环境不利)",
+        "趋势确认上涨(加分)"
+      ],
+      "sector_heat": {
+        "sector_code": "",
+        "sector_name": "未知",
+        "heat_score": 50,
+        "heat_level": "warm",
+        "sector_change": 0,
+        "up_ratio": 0.5
+      }
+    },
+    {
+      "symbol": "sh605318",
+      "name": "法狮龙",
+      "price": 93.43,
+      "changepercent": 3.01,
+      "trend_score": 100,
+      "tech_score": 59,
+      "total_score": 74.98522366552955,
+      "next_day_prob": 0.37709999999999994,
+      "signals": [
+        "均线多头排列(趋势向上)",
+        "长线趋势确认(MA60多头)",
+        "MA20上行(中期趋势向好)",
+        "放量站上MA20",
+        "突破布林上轨(强势)",
+        "量价尚可",
+        "RSI=58(动量加速区)",
+        "KDJ超买(谨慎)",
+        "MACD零轴上方(趋势加速)",
+        "冷门板块上涨(可能反弹)",
+        "大盘弱势(环境不利)",
+        "趋势确认上涨(加分)"
+      ],
+      "sector_heat": {
+        "sector_code": "new_jzjc",
+        "sector_name": "建筑建材",
+        "heat_score": 0,
+        "heat_level": "cold",
+        "sector_change": -3.2382173773645,
+        "up_ratio": 0.4
+      }
+    }
+  ]
+}
