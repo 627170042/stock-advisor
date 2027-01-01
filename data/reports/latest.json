@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-29",
+  "market_env": {
+    "level": "neutral",
+    "score": 58,
+    "signal": "谨慎选股"
+  },
+  "picks": [
+    {
+      "symbol": "sz301550",
+      "name": "斯菱智驱",
+      "price": 135.69,
+      "changepercent": 3.651,
+      "trend_score": 100,
+      "tech_score": 68,
+      "total_score": 80.83498577707667,
+      "next_day_prob": 0.5235,
+      "signals": [
+        "均线多头排列(趋势向上)",
+        "长线趋势确认(MA60多头)",
+        "股价贴近MA5(有支撑)",
+        "MA20上行(中期趋势向好)",
+        "放量站上MA20",
+        "RSI=59(动量加速区)",
+        "KDJ金叉(趋势确认)",
+        "MACD零轴上方(趋势加速)",
+        "趋势确认上涨(加分)"
+      ],
+      "sector_heat": {
+        "sector_code": "new_qczz",
+        "sector_name": "汽车制造",
+        "heat_score": 48,
+        "heat_level": "warm",
+        "sector_change": 1.5297615302334,
+        "up_ratio": 0.6
+      }
+    },
+    {
+      "symbol": "sz002987",
+      "name": "京北方",
+      "price": 12.79,
+      "changepercent": 4.493,
+      "trend_score": 100,
+      "tech_score": 59,
+      "total_score": 76.78497651346214,
+      "next_day_prob": 0.5235,
+      "signals": [
+        "均线多头排列(趋势向上)",
+        "长线趋势确认(MA60多头)",
+        "股价贴近MA5(有支撑)",
+        "MA20上行(中期趋势向好)",
+        "放量站上MA20",
+        "RSI=73(偏强)",
+        "MACD零轴上方(趋势加速)",
+        "趋势确认上涨(加分)"
+      ],
+      "sector_heat": {
+        "sector_code": "",
+        "sector_name": "未知",
+        "heat_score": 50,
+        "heat_level": "warm",
+        "sector_change": 0,
+        "up_ratio": 0.5
+      }
+    }
+  ]
+}
